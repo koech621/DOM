@@ -1,0 +1,196 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(./images/movie-background-collage.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #444;
+    letter-spacing: 4px;
+}
+
+#wrapper{
+    background-color: rgba(238, 238, 238, 0.753); /* semi-transparent */
+    max-width: 960px;
+    margin: 40px auto;
+    border-radius: 6px;
+    padding:20px;
+    border: 3px solid #444;
+}
+
+#page-banner{
+    background-color: #df5b3f;
+    padding: 10px 0;
+    text-align: center;
+    color: #fff;
+}
+
+#movie-list, #add-movie{
+    margin: 30px;
+}
+
+#movie-list ul{
+    list-style: none;
+}
+#movie-list ul li{
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    gap: 12px;
+}
+
+#movie-list ul li .name {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin-right: auto;
+    word-break: break-word;
+}
+
+#movie-list ul li .edit {
+    margin-right: 4px;
+}
+
+#movie-list ul li .delete {
+    margin-right: 0;
+}
+
+#movie-list ul li:hover{
+   border-left: #9361bf 2px solid;
+   background: #f4f4f4;
+}
+
+
+.delete {
+    background-color: #df5b3f;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, transform 0.1s;
+    font-size: 18px;
+    min-width: 36px;
+    min-height: 36px;
+}
+
+.delete:hover {
+    background: maroon;
+}
+.edit {
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 50%;
+    cursor: pointer;
+    margin-right: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, transform 0.1s;
+    font-size: 18px;
+    min-width: 36px;
+    min-height: 36px;
+}
+.edit:hover {
+    background: green;
+    transform: scale(1.1);
+}
+.delete:hover {
+    background: maroon;
+    transform: scale(1.1);
+}
+.edit i, .delete i {
+    pointer-events: none;
+}
+.save{
+    background-color: #008CBA;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+.save:hover {
+    background: darkblue;
+}
+.cancel{
+    background-color: #f44336;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.cancel:hover {
+    background: red;
+}
+#add-movie{
+    width: 400px;
+    margin: 0 auto;
+}
+
+#add-movie input{
+    margin: 20px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    width: 300px;
+    border-radius: 4px;
+}
+
+#add-movie button{
+    background: green;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#add-movie button:hover {
+    background: darkgreen;
+}
+@media (max-width: 600px) {
+    #wrapper {
+        max-width: 98vw;
+        padding: 8px;
+        margin: 8px auto;
+    }
+    #movie-list, #add-movie {
+        margin: 10px;
+    }
+    #movie-list ul li {
+        padding: 6px 0;
+        gap: 4px;
+    }
+    #movie-list ul li .name {
+        font-size: 1em;
+    }
+    .edit, .delete {
+        min-width: 28px;
+        min-height: 28px;
+        font-size: 15px;
+        padding: 4px 7px;
+    }
+    #add-movie input {
+        width: 90vw;
+        max-width: 220px;
+        padding: 7px;
+        font-size: 1em;
+    }
+    #add-movie button {
+        padding: 7px 12px;
+        font-size: 1em;
+    }
+}
+
